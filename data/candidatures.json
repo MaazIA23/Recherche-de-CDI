@@ -1,5 +1,5 @@
 {
- "maj": "2026-11-30",
+ "maj": "2026-12-03",
  "candidatures": [
   {
    "date": "2026-01-30",
@@ -1133,9 +1133,9 @@
    "poste": "Product Owner Data & IA (CDI)",
    "canal": "DIR",
    "issue": "entretien",
-   "retour": "2026-11-13",
+   "retour": "2026-12-03",
    "entretiens": 3,
-   "note": "Recommandée par Kévin Laurent (ingénieur d'affaires). Échange téléphonique le 28/10 avec Morgane Prioux (RH). Entretien visio le 29/10 avec Kévin Laurent et Morgane Prioux : très bon ressenti. Entretien le 2/11 en présentiel avec Margot Rivière (manager équipe Data Analytics) : très bon retour. 06/11 : en attente de la confirmation du projet par le client, puis rencontre prévue avec Vincent Penot (responsable Data & IA). 12/11 : relance envoyée à Morgane Prioux. 13/11 : le client attend le déblocage du budget de la mission ; réponse attendue lundi 16 ou mardi 17/11."
+   "note": "Recommandée par Kévin Laurent (ingénieur d'affaires). Échange téléphonique le 28/10 avec Morgane Prioux (RH). Entretien visio le 29/10 avec Kévin Laurent et Morgane Prioux : très bon ressenti. Entretien le 2/11 en présentiel avec Margot Rivière (manager équipe Data Analytics) : très bon retour. 06/11 : en attente de la confirmation du projet par le client, puis rencontre prévue avec Vincent Penot (responsable Data & IA). 12/11 : relance envoyée à Morgane Prioux. 13/11 : le client attend le déblocage du budget de la mission ; réponse attendue lundi 16 ou mardi 17/11. 03/12 : retour positif du client, qui confirme vouloir l'intégrer sur la mission ; Morgane Prioux valide la proposition et rappelle en début de semaine prochaine. Réponse envoyée le 03/12."
   },
   {
    "date": "2026-11-13",
@@ -1151,9 +1151,9 @@
    "entreprise": "RTE",
    "poste": "Chargé de projet SI Gestion des actifs F/H",
    "canal": "SITE",
-   "issue": "",
-   "retour": "",
-   "note": "Via Meteojob, accusé de réception RTE (SmartRecruiters) le 27/11"
+   "issue": "refus",
+   "retour": "2026-12-02",
+   "note": "Via Meteojob, accusé de réception RTE (SmartRecruiters) le 27/11 · Refus le 02/12 : dossier ne correspondant pas aux prérequis"
   },
   {
    "date": "2026-11-27",
@@ -1181,6 +1181,51 @@
    "issue": "",
    "retour": "",
    "note": "Via Taleez · candidature à finaliser : adresse e-mail à confirmer (e-mail du 27/11)"
+  },
+  {
+   "date": "2026-12-02",
+   "entreprise": "Smile",
+   "poste": "Poste à préciser",
+   "canal": "SITE",
+   "issue": "",
+   "retour": "",
+   "note": "Via Teamtailor, accusé de réception le 02/12"
+  },
+  {
+   "date": "2026-12-02",
+   "entreprise": "À préciser (via Indeed)",
+   "poste": "Chef de projet Data & IA H/F – Lyon",
+   "canal": "SITE",
+   "issue": "",
+   "retour": "",
+   "note": "Via Indeed, confirmation d'envoi le 02/12"
+  },
+  {
+   "date": "2026-12-03",
+   "entreprise": "agap2",
+   "poste": "PMO – Project Management Office (H/F) | Life Sciences",
+   "canal": "SITE",
+   "issue": "",
+   "retour": "",
+   "note": "Via HelloWork, accusé de réception le 03/12 · CV consulté par le recruteur le 03/12"
+  },
+  {
+   "date": "2026-12-03",
+   "entreprise": "Capgemini Engineering",
+   "poste": "PMO nucléaire – Lyon",
+   "canal": "LI",
+   "issue": "",
+   "retour": "",
+   "note": "Via LinkedIn le 03/12 · CV PMO nucléaire adapté"
+  },
+  {
+   "date": "2026-12-03",
+   "entreprise": "À préciser (France Travail)",
+   "poste": "Responsable transformation digitale & IA (H/F) – offre n° 217CGVW",
+   "canal": "SITE",
+   "issue": "refus",
+   "retour": "2026-12-03",
+   "note": "Via France Travail · Date d'envoi inconnue · Refus le 03/12"
   }
  ]
 }
